@@ -5,9 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <script defer src="./assets/js/index.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/reset.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
   <body>
-    
+    <button id="loadBtn">Завантажити</button>
+    <article id="userCard" style="display: none">
+      <img class="profilePhoto" src="" alt="" />
+      <div class="name"></div>
+      <div class="birthday"></div>
+      <div class="nickname"></div>
+      <div class="likesCount">
+        <i class="fa-solid fa-heart"></i>
+        <span class="count"></span>
+      </div>
+    </article>
   </body>
 </html>
